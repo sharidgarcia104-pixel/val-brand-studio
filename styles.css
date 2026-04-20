@@ -1,0 +1,121 @@
+/* Estilo elegante tipo branding */
+
+body {
+  font-family: 'Georgia', serif;
+  margin: 0;
+  background-color: #f5efe6; /* beige */
+  color: #2e2e4d;
+}
+
+header {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+header h1 {
+  font-size: 40px;
+  color: #4b4e91; /* azul elegante */
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #c8a96a; /* dorado */
+  font-style: italic;
+}
+
+/* Secciones */
+section {
+  padding: 30px;
+  text-align: center;
+}
+
+h2 {
+  color: #4b4e91;
+  margin-bottom: 15px;
+}
+
+/* Lista */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 10px 0;
+}
+
+/* Inputs */
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 200px;
+  border: 1px solid #c8a96a;
+  border-radius: 5px;
+}
+
+/* Botón */
+button {
+  padding: 10px 20px;
+  background-color: #4b4e91;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #c8a96a;
+}
+/* Animación de aparición */
+section {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: aparecer 1s ease forwards;
+}
+
+section:nth-child(2) {
+  animation-delay: 0.3s;
+}
+section:nth-child(3) {
+  animation-delay: 0.6s;
+}
+section:nth-child(4) {
+  animation-delay: 0.9s;
+}
+
+@keyframes aparecer {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Botón elegante */
+.btn {
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #4b4e91, #c8a96a);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* Hover bonito */
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Inputs más finos */
+input {
+  transition: 0.3s;
+}
+
+input:focus {
+  outline: none;
+  border: 1px solid #4b4e91;
+  box-shadow: 0 0 5px #c8a96a;
+}
